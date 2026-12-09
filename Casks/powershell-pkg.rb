@@ -3,9 +3,9 @@
 cask "powershell-pkg" do
   arch arm: "arm64", intel: "x64"
 
-  version "7.6.5"
-  sha256 arm:   "6ea58f4e91ab2df133ac18a42e291e4e870a623e3c5ab6f8368259cd9ac22770",
-         intel: "abebd1e94af6c98fdc8f2a1a51f112e8589d9624155b1cd7e42f6fef5ef7ae32"
+  version "7.7.1"
+  sha256 arm:   "0fcd8b476277acba49521c1c7ef54aa01977efa92c02297361ab9c1bd8cb48d6",
+         intel: "4d859077718f1f09a6062e2a0681118b55a8b4811ad5c2fe19e8362bd529a8a2"
 
   url "https://github.com/PowerShell/PowerShell/releases/download/v#{version}/powershell-#{version}-osx-#{arch}.pkg"
   name "PowerShell"
